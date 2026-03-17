@@ -1,0 +1,578 @@
+[
+  {
+    "id": "real-10to20-1",
+    "name": "Youth Route 1 \u2014 Lal Bahadur Stadium \u2014 Youth Assembly Point A",
+    "targetAgeGroup": "10-20",
+    "type": "speed",
+    "distance": "3.0 km",
+    "estimatedTime": "36 min",
+    "crowdLevel": 15,
+    "hasRamps": false,
+    "hasMedicalStops": false,
+    "medicalStops": 0,
+    "safetyScore": 97,
+    "destination": "Lal Bahadur Stadium \u2014 Youth Assembly Point A",
+    "isWheelchairAccessible": false,
+    "hasOxygenStations": false,
+    "hasRestPoints": false,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "speed",
+      "10-20"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.388029,
+        "lng": 78.484186,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.391497,
+        "lng": 78.482202,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.394635,
+        "lng": 78.479819,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.397663,
+        "lng": 78.477304,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.400583,
+        "lng": 78.474659,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.403171,
+        "lng": 78.471614,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.4062,
+        "lng": 78.4691,
+        "label": "Lal Bahadur Stadium \u2014 Youth Assembly Point A"
+      }
+    ]
+  },
+  {
+    "id": "real-10to20-2",
+    "name": "Youth Route 2 \u2014 Necklace Road Open Ground \u2014 Youth Assembly Point B",
+    "targetAgeGroup": "10-20",
+    "type": "balanced",
+    "distance": "2.9 km",
+    "estimatedTime": "35 min",
+    "crowdLevel": 28,
+    "hasRamps": false,
+    "hasMedicalStops": false,
+    "medicalStops": 0,
+    "safetyScore": 93,
+    "destination": "Necklace Road Open Ground \u2014 Youth Assembly Point B",
+    "isWheelchairAccessible": false,
+    "hasOxygenStations": false,
+    "hasRestPoints": false,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "balanced",
+      "10-20"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.381657,
+        "lng": 78.484986,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.378615,
+        "lng": 78.482686,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.375346,
+        "lng": 78.480827,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.372003,
+        "lng": 78.479113,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.368586,
+        "lng": 78.477543,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.364943,
+        "lng": 78.476414,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.3616,
+        "lng": 78.4747,
+        "label": "Necklace Road Open Ground \u2014 Youth Assembly Point B"
+      }
+    ]
+  },
+  {
+    "id": "real-10to20-3",
+    "name": "Youth Route 3 \u2014 Secunderabad Parade Ground \u2014 Youth Assembly Point C",
+    "targetAgeGroup": "10-20",
+    "type": "safe",
+    "distance": "6.3 km",
+    "estimatedTime": "75 min",
+    "crowdLevel": 41,
+    "hasRamps": false,
+    "hasMedicalStops": false,
+    "medicalStops": 0,
+    "safetyScore": 89,
+    "destination": "Secunderabad Parade Ground \u2014 Youth Assembly Point C",
+    "isWheelchairAccessible": false,
+    "hasOxygenStations": false,
+    "hasRestPoints": true,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "safe",
+      "10-20"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.392857,
+        "lng": 78.488357,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.400424,
+        "lng": 78.49139,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.40821,
+        "lng": 78.493387,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.416067,
+        "lng": 78.495044,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.423995,
+        "lng": 78.496362,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.432143,
+        "lng": 78.496643,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.44,
+        "lng": 78.4983,
+        "label": "Secunderabad Parade Ground \u2014 Youth Assembly Point C"
+      }
+    ]
+  },
+  {
+    "id": "real-21to45-1",
+    "name": "Adult Route 1 \u2014 Hyderabad Community Relief Hub \u2014 Begumpet",
+    "targetAgeGroup": "21-45",
+    "type": "balanced",
+    "distance": "3.2 km",
+    "estimatedTime": "39 min",
+    "crowdLevel": 15,
+    "hasRamps": false,
+    "hasMedicalStops": true,
+    "medicalStops": 1,
+    "safetyScore": 97,
+    "destination": "Hyderabad Community Relief Hub \u2014 Begumpet",
+    "isWheelchairAccessible": false,
+    "hasOxygenStations": false,
+    "hasRestPoints": false,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "balanced",
+      "21-45"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.388943,
+        "lng": 78.485343,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.393123,
+        "lng": 78.484676,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.397125,
+        "lng": 78.48349,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.401068,
+        "lng": 78.482132,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.404952,
+        "lng": 78.480605,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.408657,
+        "lng": 78.478557,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.4126,
+        "lng": 78.4772,
+        "label": "Hyderabad Community Relief Hub \u2014 Begumpet"
+      }
+    ]
+  },
+  {
+    "id": "real-21to45-2",
+    "name": "Adult Route 2 \u2014 Dilsukhnagar Community Centre",
+    "targetAgeGroup": "21-45",
+    "type": "speed",
+    "distance": "4.4 km",
+    "estimatedTime": "53 min",
+    "crowdLevel": 28,
+    "hasRamps": false,
+    "hasMedicalStops": true,
+    "medicalStops": 1,
+    "safetyScore": 93,
+    "destination": "Dilsukhnagar Community Centre",
+    "isWheelchairAccessible": false,
+    "hasOxygenStations": false,
+    "hasRestPoints": false,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "speed",
+      "21-45"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.382686,
+        "lng": 78.492129,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.379421,
+        "lng": 78.497152,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.376872,
+        "lng": 78.50248,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.374557,
+        "lng": 78.507909,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.372478,
+        "lng": 78.513438,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.371114,
+        "lng": 78.519271,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.3688,
+        "lng": 78.5247,
+        "label": "Dilsukhnagar Community Centre"
+      }
+    ]
+  },
+  {
+    "id": "real-21to45-3",
+    "name": "Adult Route 3 \u2014 Miyapur Emergency Shelter",
+    "targetAgeGroup": "21-45",
+    "type": "safe",
+    "distance": "14.4 km",
+    "estimatedTime": "173 min",
+    "crowdLevel": 41,
+    "hasRamps": false,
+    "hasMedicalStops": true,
+    "medicalStops": 1,
+    "safetyScore": 89,
+    "destination": "Miyapur Emergency Shelter",
+    "isWheelchairAccessible": false,
+    "hasOxygenStations": false,
+    "hasRestPoints": true,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "safe",
+      "21-45"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.394129,
+        "lng": 78.469943,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.406192,
+        "lng": 78.454784,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.416045,
+        "lng": 78.438422,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.425174,
+        "lng": 78.421665,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.433578,
+        "lng": 78.404513,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.439771,
+        "lng": 78.386157,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.4489,
+        "lng": 78.3694,
+        "label": "Miyapur Emergency Shelter"
+      }
+    ]
+  },
+  {
+    "id": "real-46plus-1",
+    "name": "Senior Route 1 \u2014 Osmania General Hospital \u2014 Evacuation Wing",
+    "targetAgeGroup": "46+",
+    "type": "safe",
+    "distance": "6.3 km",
+    "estimatedTime": "75 min",
+    "crowdLevel": 15,
+    "hasRamps": true,
+    "hasMedicalStops": true,
+    "medicalStops": 3,
+    "safetyScore": 97,
+    "destination": "Osmania General Hospital \u2014 Evacuation Wing",
+    "isWheelchairAccessible": true,
+    "hasOxygenStations": true,
+    "hasRestPoints": true,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "safe",
+      "46+"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.392843,
+        "lng": 78.488357,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.400395,
+        "lng": 78.491388,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.408167,
+        "lng": 78.493384,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.41601,
+        "lng": 78.495041,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.423924,
+        "lng": 78.496359,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.432057,
+        "lng": 78.496643,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.4399,
+        "lng": 78.4983,
+        "label": "Osmania General Hospital \u2014 Evacuation Wing"
+      }
+    ]
+  },
+  {
+    "id": "real-46plus-2",
+    "name": "Senior Route 2 \u2014 Nizam's Institute of Medical Sciences (NIMS)",
+    "targetAgeGroup": "46+",
+    "type": "balanced",
+    "distance": "3.2 km",
+    "estimatedTime": "39 min",
+    "crowdLevel": 28,
+    "hasRamps": true,
+    "hasMedicalStops": true,
+    "medicalStops": 3,
+    "safetyScore": 93,
+    "destination": "Nizam's Institute of Medical Sciences (NIMS)",
+    "isWheelchairAccessible": true,
+    "hasOxygenStations": true,
+    "hasRestPoints": true,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "balanced",
+      "46+"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.388943,
+        "lng": 78.485343,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.393123,
+        "lng": 78.484676,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.397125,
+        "lng": 78.48349,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.401068,
+        "lng": 78.482132,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.404952,
+        "lng": 78.480605,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.408657,
+        "lng": 78.478557,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.4126,
+        "lng": 78.4772,
+        "label": "Nizam's Institute of Medical Sciences (NIMS)"
+      }
+    ]
+  },
+  {
+    "id": "real-46plus-3",
+    "name": "Senior Route 3 \u2014 Gandhi Hospital \u2014 Senior Evacuation Hub",
+    "targetAgeGroup": "46+",
+    "type": "safe",
+    "distance": "8.6 km",
+    "estimatedTime": "104 min",
+    "crowdLevel": 41,
+    "hasRamps": true,
+    "hasMedicalStops": true,
+    "medicalStops": 3,
+    "safetyScore": 89,
+    "destination": "Gandhi Hospital \u2014 Senior Evacuation Hub",
+    "isWheelchairAccessible": true,
+    "hasOxygenStations": true,
+    "hasRestPoints": true,
+    "terrainType": "flat",
+    "suitabilityTags": [
+      "safe",
+      "46+"
+    ],
+    "points": [
+      {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "label": "Your Location"
+      },
+      {
+        "lat": 17.385,
+        "lng": 78.498286,
+        "label": "Waypoint 2"
+      },
+      {
+        "lat": 17.382971,
+        "lng": 78.509871,
+        "label": "Waypoint 3"
+      },
+      {
+        "lat": 17.38247,
+        "lng": 78.521457,
+        "label": "Waypoint 4"
+      },
+      {
+        "lat": 17.38247,
+        "lng": 78.533043,
+        "label": "Waypoint 5"
+      },
+      {
+        "lat": 17.382971,
+        "lng": 78.544629,
+        "label": "Waypoint 6"
+      },
+      {
+        "lat": 17.385,
+        "lng": 78.556214,
+        "label": "Waypoint 7"
+      },
+      {
+        "lat": 17.385,
+        "lng": 78.5678,
+        "label": "Gandhi Hospital \u2014 Senior Evacuation Hub"
+      }
+    ]
+  }
+]
